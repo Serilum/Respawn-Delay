@@ -1,6 +1,6 @@
 package com.serilum.respawndelay.events;
 
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.respawndelay.config.ConfigHandler;
 import com.serilum.respawndelay.util.Reference;
 import com.serilum.respawndelay.util.Util;

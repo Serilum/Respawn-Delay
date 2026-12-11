@@ -1,7 +1,7 @@
 package com.serilum.respawndelay;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.respawndelay.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.respawndelay.neoforge.events.NeoForgeRespawningEvent;
 import com.serilum.respawndelay.util.Reference;

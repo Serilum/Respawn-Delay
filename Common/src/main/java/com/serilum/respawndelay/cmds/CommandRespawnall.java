@@ -1,13 +1,13 @@
 package com.serilum.respawndelay.cmds;
 
 import com.mojang.brigadier.CommandDispatcher;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.respawndelay.events.RespawningEvent;
 import com.serilum.respawndelay.util.Util;
 import net.minecraft.ChatFormatting;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.CommandPermissionLevels;
 import net.minecraft.commands.Commands;
-import net.minecraft.server.permissions.Permissions;
 import net.minecraft.server.level.ServerPlayer;
 
 import java.util.ArrayList;
@@ -15,7 +15,7 @@ import java.util.UUID;
 
 public class CommandRespawnall {
 	public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
-		dispatcher.register(Commands.literal("respawnall").requires((iCommandSender) -> iCommandSender.permissions().hasPermission(Permissions.COMMANDS_ADMIN))
+		dispatcher.register(Commands.literal("respawnall").requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_ADMINS))
 			.executes((command) -> {
 				CommandSourceStack source = command.getSource();
 

@@ -1,7 +1,7 @@
 package com.serilum.respawndelay.util;
 
-import com.natamus.collective.functions.MessageFunctions;
-import com.natamus.collective.functions.PlayerFunctions;
+import com.serilum.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.PlayerFunctions;
 import com.serilum.respawndelay.config.ConfigHandler;
 import com.serilum.respawndelay.events.RespawningEvent;
 import net.minecraft.ChatFormatting;

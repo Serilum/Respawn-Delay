@@ -1,8 +1,8 @@
 package com.serilum.respawndelay;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectivePlayerEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectivePlayerEvents;
 import com.serilum.respawndelay.cmds.CommandRespawnall;
 import com.serilum.respawndelay.events.RespawningEvent;
 import com.serilum.respawndelay.util.Reference;
