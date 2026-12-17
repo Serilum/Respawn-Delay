@@ -43,9 +43,7 @@ public class ForgeRespawningEvent {
 			return;
 		}
 
-		if (!RespawningEvent.onPlayerDeath((ServerPlayer)entity, e.getSource(), 0)) {
-			e.setCanceled(true);
-		}
+		RespawningEvent.onPlayerDeath((ServerPlayer)entity);
 	}
 
 	@SubscribeEvent

@@ -38,26 +38,25 @@ public class ModFabric implements ModInitializer {
 			CommandRespawnall.register(dispatcher);
 		});
 
-		CollectivePlayerEvents.PLAYER_TICK.register((ServerLevel world, ServerPlayer player) -> {
-			RespawningEvent.onPlayerTick(world, player);
+		CollectivePlayerEvents.PLAYER_TICK.register((ServerLevel serverLevel, ServerPlayer player) -> {
+			RespawningEvent.onPlayerTick(serverLevel, player);
 		});
 
 		ServerLivingEntityEvents.ALLOW_DEATH.register((LivingEntity livingEntity, DamageSource damageSource, float damageAmount) -> {
 			if (livingEntity instanceof ServerPlayer) {
-				if (Util.isSavedByTotem((ServerPlayer)livingEntity, damageSource)) {
-					return true;
+				if (!Util.isSavedByTotem((ServerPlayer)livingEntity, damageSource)) {
+					RespawningEvent.onPlayerDeath((ServerPlayer)livingEntity);
 				}
-				return RespawningEvent.onPlayerDeath((ServerPlayer)livingEntity, damageSource, damageAmount);
 			}
 			return true;
 		});
 
-		CollectivePlayerEvents.PLAYER_LOGGED_IN.register((Level world, Player player) -> {
-			RespawningEvent.onPlayerLogin(world, player);
+		CollectivePlayerEvents.PLAYER_LOGGED_IN.register((Level level, Player player) -> {
+			RespawningEvent.onPlayerLogin(level, player);
 		});
 
-		CollectivePlayerEvents.PLAYER_LOGGED_OUT.register((Level world, Player player) -> {
-			RespawningEvent.onPlayerLogout(world, player);
+		CollectivePlayerEvents.PLAYER_LOGGED_OUT.register((Level level, Player player) -> {
+			RespawningEvent.onPlayerLogout(level, player);
 		});
 	}
 
