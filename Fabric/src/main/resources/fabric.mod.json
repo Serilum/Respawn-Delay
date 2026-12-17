@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "respawndelay",
-  "version": "5.2",
+  "version": "6.0",
 
   "name": "Respawn Delay",
   "description": "Players enter spectator mode on death for a configurable amount of time.",
@@ -23,7 +23,7 @@
     "fabric": "*",
     "minecraft": ">=1.20",
     "java": ">=17",
-    "collective": ">=8.72"
+    "collective": ">=9.1"
   },
 
   "custom": {
@@ -41,7 +41,6 @@
 	  "If you would like to contribute too, check out https://serilum.com/donate",
 	  " ",
 	  "Membership sponsors:",
-	  " AnyankaT",
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",
