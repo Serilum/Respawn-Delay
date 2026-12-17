@@ -38,21 +38,18 @@ public class ForgeRespawningEvent {
 	}
 
 	@SubscribeEvent
-	public static boolean onPlayerDeath(LivingDeathEvent e) {
+	public static void onPlayerDeath(LivingDeathEvent e) {
 		Entity entity = e.getEntity();
 		Level level = entity.level();
 		if (level.isClientSide()) {
-			return false;
+			return;
 		}
 
 		if (!(entity instanceof Player)) {
-			return false;
+			return;
 		}
 
-		if (!RespawningEvent.onPlayerDeath((ServerPlayer)entity, e.getSource(), 0)) {
-			return true;
-		}
-		return false;
+		RespawningEvent.onPlayerDeath((ServerPlayer)entity);
 	}
 
 	@SubscribeEvent

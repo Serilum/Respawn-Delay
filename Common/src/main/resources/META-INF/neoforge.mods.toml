@@ -6,7 +6,7 @@ iconFile="icon.png"
 
 [[mods]]
 modId="respawndelay"
-version="5.2"
+version="6.0"
 displayName="Respawn Delay"
 displayURL="https://serilum.com/mod/respawn-delay"
 authors="Serilum"
@@ -22,7 +22,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.respawndelay]]
     modId="collective"
     type="required"
-    versionRange="[8.92,)"
+    versionRange="[9.1,)"
     ordering="NONE"
     side="BOTH"
 
